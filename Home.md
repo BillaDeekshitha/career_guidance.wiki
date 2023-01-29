@@ -1,8 +1,5 @@
 <!DOCTYPE html>
 <html>
-<head>
-<title>Page Title</title>
-</head>
 <body>
 <body style="background-color:DarkBlue;">
 <h1 style="text-align:center;font-size:300%;color:red;">CAREER GUIDENCE</h1>
